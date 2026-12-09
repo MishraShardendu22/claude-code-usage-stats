@@ -1,0 +1,10 @@
+[Unit]
+Description=Nightly Claude Code usage stats export
+
+[Timer]
+OnCalendar=*-*-* 23:45:00
+Persistent=true
+RandomizedDelaySec=5min
+
+[Install]
+WantedBy=timers.target
