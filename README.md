@@ -4,7 +4,7 @@ My Claude Code usage, published nightly to `stats.json` and shown on [mishrashar
 
 ## How it updates
 
-A systemd user timer runs `scripts/export_stats.py` at 23:45 every night (or at next boot if the laptop was off). It reads `~/.claude/stats-cache.json`, merges it with the existing `stats.json` and pushes only when something changed.
+A systemd user timer runs `scripts/export_stats.py` at 23:45 every night (or at next boot if the laptop was off). Like Claude Code's `/stats`, it takes completed days from `~/.claude/stats-cache.json` and counts newer days live from the transcripts in `~/.claude/projects`. It merges the result with the existing `stats.json` and pushes only when something changed.
 
 The merge never drops a day or lowers a total, so deleting old Claude Code transcripts cannot erase published history.
 
