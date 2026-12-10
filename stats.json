@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T18:17:11+00:00",
+  "updatedAt": "2026-12-10T05:34:34+00:00",
   "firstSessionDate": "2026-08-27T07:07:15.827Z",
   "totals": {
-    "sessions": 791,
+    "sessions": 792,
     "messages": 656707
   },
   "longestSession": {
@@ -42,10 +42,10 @@
       "cacheCreationInputTokens": 557853814
     },
     "claude-opus-5-5": {
-      "inputTokens": 643648,
+      "inputTokens": 643654,
       "outputTokens": 268263558,
-      "cacheReadInputTokens": 108669747105,
-      "cacheCreationInputTokens": 2167296407
+      "cacheReadInputTokens": 108675465744,
+      "cacheCreationInputTokens": 2167471185
     },
     "claude-sonnet-5": {
       "inputTokens": 6984,
@@ -1017,12 +1017,12 @@
     },
     {
       "date": "2026-12-09",
-      "messages": 14855,
-      "sessions": 10,
-      "toolCalls": 1343,
+      "messages": 14813,
+      "sessions": 11,
+      "toolCalls": 1356,
       "tokensByModel": {
-        "claude-opus-5-5": 776594836,
-        "claude-fable-5-2": 192089
+        "claude-fable-5-2": 192089,
+        "claude-opus-5-5": 782439670
       }
     }
   ]
