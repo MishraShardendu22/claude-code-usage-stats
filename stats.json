@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T18:17:52+00:00",
+  "updatedAt": "2026-12-12T18:18:29+00:00",
   "firstSessionDate": "2026-08-27T07:07:15.827Z",
   "totals": {
-    "sessions": 812,
-    "messages": 669705
+    "sessions": 814,
+    "messages": 677058
   },
   "longestSession": {
     "startedAt": "2026-11-02T09:09:02.097Z",
@@ -18,10 +18,10 @@
       "cacheCreationInputTokens": 145626562
     },
     "claude-fable-5-2": {
-      "inputTokens": 11534,
-      "outputTokens": 5501345,
-      "cacheReadInputTokens": 1391886838,
-      "cacheCreationInputTokens": 50597688
+      "inputTokens": 11858,
+      "outputTokens": 5655311,
+      "cacheReadInputTokens": 1419310827,
+      "cacheCreationInputTokens": 52110076
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 1110,
@@ -42,10 +42,10 @@
       "cacheCreationInputTokens": 557853814
     },
     "claude-opus-5-5": {
-      "inputTokens": 652490,
-      "outputTokens": 270564000,
-      "cacheReadInputTokens": 109478424462,
-      "cacheCreationInputTokens": 2194956212
+      "inputTokens": 657490,
+      "outputTokens": 272020990,
+      "cacheReadInputTokens": 109858129170,
+      "cacheCreationInputTokens": 2214185672
     },
     "claude-sonnet-5": {
       "inputTokens": 6984,
@@ -1037,12 +1037,22 @@
     },
     {
       "date": "2026-12-11",
-      "messages": 5129,
-      "sessions": 11,
-      "toolCalls": 471,
+      "messages": 5688,
+      "sessions": 12,
+      "toolCalls": 510,
       "tokensByModel": {
-        "claude-opus-5-5": 388094342,
+        "claude-opus-5-5": 409725753,
         "claude-sonnet-5-5": 179891
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "messages": 6794,
+      "sessions": 1,
+      "toolCalls": 838,
+      "tokensByModel": {
+        "claude-fable-5-2": 29090667,
+        "claude-opus-5-5": 378764747
       }
     }
   ]
